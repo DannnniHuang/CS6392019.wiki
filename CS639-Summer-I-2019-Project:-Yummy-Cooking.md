@@ -52,3 +52,5 @@ After going through few similar cooking apps, we found that they provide online 
 We use android studio to develop the app. The min SDK19 and target SDK 28.
 
 
+![Pen and paper design](https://github.com/DannnniHuang/CS6392019/blob/origin/master/YummyProject/pen%20and%20paper%20design1.png)
+
