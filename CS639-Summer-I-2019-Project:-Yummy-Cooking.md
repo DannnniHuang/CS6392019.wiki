@@ -51,3 +51,4 @@ After going through few similar cooking apps, we found that they provide online 
 
 We use android studio to develop the app. The min SDK19 and target SDK 28.
 
+
