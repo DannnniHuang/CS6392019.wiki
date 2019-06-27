@@ -1,6 +1,6 @@
 ## CS639 Summer I 2019
 ## Project: Yummy Cooking
-** Team Member: Danni Huang , Guanggeng Yang
+**Team Member: Danni Huang , Guanggeng Yang**
 
 
 ### 1.	What is/are the problem/s you want to solve? Please provide background based on research. 
